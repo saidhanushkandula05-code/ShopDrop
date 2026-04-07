@@ -1,0 +1,112 @@
+.home-hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, #1e1a0f 0%, var(--bg) 70%);
+  z-index: 0;
+}
+
+.home-hero__content {
+  position: relative;
+  z-index: 1;
+}
+
+.home-hero__tag {
+  color: var(--accent);
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.home-hero__title {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+}
+
+.home-hero__title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.home-hero__subtitle {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  max-width: 480px;
+  line-height: 1.7;
+  margin: 0 auto 2.5rem;
+}
+
+.home-hero__cta {
+  background: var(--accent);
+  color: #000;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  display: inline-block;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.home-hero__cta:hover {
+  background: var(--accent2);
+  transform: scale(1.03);
+}
+
+.home-categories {
+  padding: 4rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.home-categories__title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+.home-categories__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.home-category-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  display: block;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.home-category-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.home-category-card__emoji {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.home-category-card__name {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
